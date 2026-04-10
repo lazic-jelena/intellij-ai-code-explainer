@@ -1,0 +1,19 @@
+<idea-plugin>
+    <id>rs.jelenalazic.aiexplainer</id>
+    <name>Explain Selected Code</name>
+    <vendor email="jelena@example.com">Jelena Lazić</vendor>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.lang</depends>
+
+    <actions>
+        <action
+                id="rs.jelenalazic.aiexplainer.actions.ExplainSelectedCodeAction"
+                class="rs.jelenalazic.aiexplainer.actions.ExplainSelectedCodeAction"
+                text="Explain Selected Code"
+                description="Explain the currently selected code with an AI model">
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>
